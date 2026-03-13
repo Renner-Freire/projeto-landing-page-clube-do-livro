@@ -1,0 +1,687 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img{
+max-width:100%;
+height:auto;
+display:block;
+}
+
+html{
+    scroll-behavior: smooth;
+    
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    overflow-x:hidden; 
+    
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    
+    
+    /* position: sticky → faz o menu grudar no topo quando a página rola
+
+    top: 0 → define que ele fica no topo
+
+    z-index → garante que ele fique acima de outros elementos */
+
+
+}
+
+.header span{
+    color: gold;
+}
+
+.logo img{
+    width: 50px;
+}
+
+.header .nav ul{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+   
+}
+
+.botao-hamburguer{
+display:none;
+font-size:28px;
+background:none;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+.nav a{
+    font-size: 15px;
+}
+
+.header .title2{
+    color: blue;
+   
+}
+
+.banner img{
+animation: flutuar 4s infinite ease-in-out;
+}
+
+@keyframes flutuar{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+
+.title2 {
+    color: blue;
+    -webkit-text-stroke: 0.6px white;
+}
+
+ .nav a {
+    padding: 10px;
+    border-radius: 15px;
+    border: 1px solid transparent; /* já reserva o espaço */
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: gold;
+    border: 1px solid gold;
+}
+ 
+.header .nav ul{
+    list-style-type: none;
+}
+#title{
+    display: flex;
+    flex-direction: column;
+    line-height: 30px;
+   
+}
+#btn-informacoes{
+    border: solid 1px gold;
+}
+#btn-informacoes:hover{
+    background-color: gold;
+    color: black;
+    transition: ease-in-out 0.3s;
+}
+.menu li{
+    font-size: 20px;
+    list-style-type: none;
+    color: white;
+    
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+}
+.banner img{
+    width: 100%;
+    display: block;
+    max-height:800px;
+height:auto;
+    
+}
+  .main {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    background: linear-gradient(to right, #ff0000, #c40000);
+    padding: 80px 10%;
+    gap: 40px;
+
+}
+
+
+h1{
+    font-weight: 600;
+}
+h2{
+    font-size: 40px;
+    line-height: 60px;
+}
+.main aside p{
+    font-size: 20px;
+    max-width:650px;
+    line-height: 30px;
+    color: #555;
+}
+.main img{
+    width: 100%;
+    max-width: 450px;  
+    margin: 0 auto;
+    border-radius: 70%;
+}
+
+/* troquei a propriedade width para max-width */
+.main aside p{
+    color: white;
+    font-size: 25px;
+    font-weight: 200;
+    margin-top: 15px;
+
+}
+article img {
+    max-width: 500px;
+    filter: drop-shadow(0px 10px 20px rgba(0,0,0,0.4));
+    transition: 0.3s;
+}
+
+article img:hover {
+    filter: drop-shadow(0px 25px 60px rgba(0,0,0,0.8));
+    /* transform: scale(1.1);
+    transition: ease-in-out 0.9s; */
+    cursor: pointer;
+    margin-bottom: 1px solid black;
+}
+
+article img{
+animation: flutuar 4s infinite ease-in-out;
+}
+
+@keyframes flutuar{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+.main button{
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 20px;
+    border: solid 1px black
+}
+
+.main button:hover{
+    background-color: gold;
+    color: black;
+    transition: ease-in-out 0.3s;
+    cursor: pointer;
+}
+
+
+.informacoes{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 40px;
+    padding: 15px;
+    align-items: center;
+    background-color: #c40000;
+}
+
+.informacoes img{
+    width: 100%;
+    max-width: 250px;
+    border-radius: 50px;
+}
+.informacoes p{
+    max-width:650px;
+    color: white;
+    font-size: 20px;
+    line-height: 35px;
+}
+
+.redes-sociais{
+display:flex;
+flex-direction:column;
+gap:15px;
+color: black;
+border-left:2px solid rgba(255,255,255,0.3);
+padding-left:20px;
+}
+
+.redes-sociais a{
+display:flex;
+align-items:center;
+gap:10px;
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+.redes-sociais a:hover{
+color:rgb(21, 21, 20);
+}
+
+.redes-sociais i{
+font-size:22px;
+}
+.faq{
+    display: flex;
+    justify-content: space-evenly;
+    border-top: solid 1px rgba(255,255,255,0.3);
+     background: linear-gradient(to right, #ff0000, #c40000);
+     padding: 30px;
+     width: 100%;
+}
+
+  .perguntas-frequentes{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 100%;
+}
+
+.perguntas-frequentes p{
+    max-width: 850px;
+    font-size: 20px;
+    color: aliceblue;
+
+}
+    
+    /* max-width: 600px;
+    width: 100%;
+    
+    colocamos dessa forma para não quebrar em telas menores ( o texto fica saindo da tela)
+    
+    */
+
+
+.faq summary{
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 10px;
+    border: solid 1px transparent; /* já reserva o espaço */
+    transition: ease-in-out 0.3s;
+    max-width: 500px;
+}
+.faq summary p{
+    font-size: 18px;
+    border: solid 1px transparent; /* já reserva o espaço */
+    transition: ease-in-out 0.3s;
+    max-width: 500px;
+}
+.coluna-lateral{
+align-items: center;
+display:flex;
+flex-direction:column;
+gap:30px;
+padding:30px;
+border: solid 1px rgba(255,255,255,0.3);
+background: rgba(0,0,0,0.25);
+border-radius: 10px;
+backdrop-filter: blur(5px);
+}
+.fotos-evento img{
+
+    max-width: 270px;
+    border-radius: 15px;
+    margin: 10px;
+    border: 2px solid rgba(18, 15, 15, 0.751);
+    box-shadow: 
+    0 0 5px rgb(9, 5, 5),
+    0 0 10px rgb(22, 13, 13),
+    0 0 20px rgba(255,255,255,0.8);
+    transition: 1.2s ease;
+}
+
+.fotos-evento img:hover{
+    transform: scale(1.08);
+    filter: drop-shadow(0px 20px 35px rgba(0,0,0,0.6));
+    cursor: pointer;
+}
+.coluna-lateral ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.imagem2{
+    max-width: 350px;
+    border-radius: 50%;
+    margin-top: 15px;
+}
+
+footer{
+    background-color: #ff0000;
+    border-top: solid 2px rgba(255,255,255,0.3);
+    
+    
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1250px;
+    margin: auto;
+    padding: 20px;
+    margin: auto;
+}
+
+.infor-footer p{
+    max-width: 350px;
+    
+
+}
+
+.logo-footer img{
+    max-width: 100px;
+    border-radius: 50%;
+    /* margin-left: 50px; */
+}
+
+.footer-contato{
+display:flex;
+flex-direction:column;
+gap:15px;
+color: black;
+border-left:2px solid rgba(255,255,255,0.3);
+padding-left:20px;
+margin-right: 30px;
+}
+
+.footer-contato a{
+display:flex;
+align-items:center;
+gap:10px;
+text-decoration:none;
+color:black;
+font-size:18px;
+font-size: 15px;
+}
+
+.footer-contato :hover{
+    color:aliceblue;
+}
+
+.footer-legal{
+    /* border-top:1px solid #333; */
+    text-align:center;
+    padding:20px;
+    font-size:13px;
+    color:white;
+   
+}
+
+.footer-legal p{
+    margin-top: 30px;
+
+}
+.copy{
+    margin-top:10px;
+    font-size:12px;
+}
+
+
+
+
+
+@media (max-width: 650px){
+    .header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 10px;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    
+    
+    /* position: sticky → faz o menu grudar no topo quando a página rola
+
+    top: 0 → define que ele fica no topo
+
+    z-index → garante que ele fique acima de outros elementos */
+
+
+}
+.botao-hamburguer{
+display:block;
+}
+
+.nav{
+display:none;
+width:100%;
+}
+
+.nav.ativo{
+display:block;
+}
+
+.nav ul{
+flex-direction:column;
+align-items:center;
+gap:15px;
+margin-top:15px;
+}
+
+.nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.main {
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(to right, #ff0000, #c40000);
+    padding: 80px 10%;
+    gap: 40px;
+
+
+}
+ 
+.main aside p{
+    text-align: center;
+    font-size: 15px;
+    max-width: 500px;
+    width: 100%;
+    line-height: 30px;
+    color: #161515;
+    font-weight: 400;
+}
+.main aside h2{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 25px;
+}
+
+.main aside h1{
+    text-align: center;
+}
+
+.main img{
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    border-radius: 70%;
+}
+
+.main button {
+    display: flex;
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 10px;
+    border-radius: 20px;
+    border: solid 1px black;
+    justify-content: center;
+}
+
+.informacoes{
+    display: flex;
+    flex-direction: column;
+   
+}
+
+.informacoes img{
+    width: 150px;
+}
+.informacoes h2{
+    font-size: 20px;
+    text-align: center;
+}
+.informacoes p{
+    font-size: 15px;
+    text-align: center;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+    padding: 25px;
+    
+}
+
+.redes-sociais{
+display:flex;
+flex-direction:column;
+gap:15px;
+color: black;
+border-left:none;
+padding: 25px;
+
+
+}
+
+.redes-sociais a{
+display:flex;
+align-items:center;
+gap:15px;
+text-decoration:none;
+color:white;
+font-size:15px;
+}
+
+.faq{
+    
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+   
+}
+
+.faq .perguntas-frequentes img{
+    width: 150px;
+    display: flex;
+    align-items: center;
+
+}
+
+.perguntas-frequentes{
+    display: flex;
+    text-align: center;
+}
+
+.perguntas-frequentes h2{
+    font-size: 20px;
+    text-align: center;
+
+}
+.perguntas-frequentes summary {
+    font-size: 18px;
+   
+
+}
+
+.perguntas-frequentes p{
+    font-size: 12px;
+    color: black;
+    
+    
+
+}
+.perguntas-frequentes img{
+   
+   margin: auto;
+   margin-top: 25px;
+   margin-bottom: 25px;
+
+}
+
+.coluna-lateral h3{
+    font-size: 18px;
+   
+}
+
+.fotos-evento li img{
+    width: 100%;
+    max-width: 245px;
+
+}
+
+.footer-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    
+    
+}
+.footer-contato{
+    gap: 25px;
+    margin-top: 45px;
+    margin-right: auto;
+}
+
+.footer-container .logo-footer img{
+
+margin-top: 25px;
+}
+
+
+}
+
+
+
+@media (max-width: 1024px){
+.main{
+flex-direction: column;
+text-align:center;
+}
+.nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.informacoes{
+flex-direction: column;
+}
+
+.perguntas-frequentes p{
+    color: black;
+
+}
+
+.faq{
+flex-direction: column;
+align-items:center;
+}
+.perguntas-frequentes img{
+    width: 250px;
+    margin: 25px auto 40px;
+    
+}
+.footer-container{
+ gap: 20px;
+}
+
+.footer-container .logo-footer img{
+    margin: 15px;
+    width: 80px;
+}
+
+}
